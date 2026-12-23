@@ -898,6 +898,33 @@ body.role-hr .rolebar,body.role-tenant .rolebar{display:flex}body.role-hr #view,
 @media(min-width:561px) and (max-width:900px){.top .input{display:flex;max-width:25vw}.top .crumb{max-width:23vw}}
 @media(prefers-reduced-motion:reduce){.rail,.rail *,.btn,.modal,.page *{transition:none!important;animation:none!important}}
 </style><style>.msgV{font-size:13px}.modal:has(.msgV){width:610px}.msgV [hidden]{display:none!important}.msgV textarea{resize:vertical;width:100%;border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--surface);color:var(--ink);font:400 14px/1.55 var(--f-body)}.msgBar,.msgCheck{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.msgBar strong,#msgCount{margin-right:auto}.msgBar strong{font-size:14px}.msgV .btn.s{font-size:12px;min-height:30px}.msgSample{margin:14px 0;padding:12px 14px;border-radius:8px;background:var(--bg)}.msgSample summary{cursor:pointer;font-weight:600}#msgPreview{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;margin-top:10px}.msgCheck{font-weight:600;cursor:pointer;padding:6px 0}.msgCheck input{width:17px;height:17px;accent-color:var(--brand-ink)}.msgHelp,#msgError{font-size:12px;line-height:1.55;color:var(--ink-2);margin-top:5px}#msgError{color:var(--err)}.msgBar.muted{font-size:12px}.msgV .vl{margin:10px 0}.msgV #msgOptions{border-top:1px solid var(--line);padding-top:8px}.modal:has(.msgV) .mf{padding:12px 16px}.vchip.mail,.vchip.sms{background:var(--brand-soft);color:var(--brand-ink)}.vchip{overflow-wrap:anywhere}.vchip svg{flex:none}
+</style><style>[data-screen=process] [hidden]{display:none!important}
+.sendSearch,.chosenV,.paperPick{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:14px 16px}
+.sendSearch label{display:flex;align-items:center;gap:8px;min-width:0;border:1px solid var(--line);padding:9px 12px;border-radius:9px;width:min(100%,340px)}
+.sendSearch input{background:none;border:none;font:inherit;color:inherit;min-width:0;width:100%}
+.sendSearch svg,.paperPick svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;flex:none}
+.sendSearch span,.letterV .muted,.docCopy{font-size:12px;line-height:1.6;color:var(--ink-2)}
+#docMatches{overflow:auto;max-height:min(31dvh,250px);border:1px solid var(--line);border-radius:10px}
+.paperPick{width:100%;font:500 13px var(--f-body);text-align:left;color:var(--ink);background:var(--surface);border:0;border-bottom:1px solid var(--line-2);cursor:pointer;padding:12px}
+.paperPick:last-child{border:0}.paperPick:hover,.paperPick:focus-visible{background:var(--bg)}.paperPick span:first-of-type{flex:1}.paperPick span:last-child{font-size:20px;color:var(--ink-3)}
+.dempty{padding:24px;text-align:center;color:var(--ink-2)}.docCreate{padding-top:10px}.docCreate button{color:var(--brand-ink);background:var(--brand-soft);font-weight:600;width:100%;justify-content:center;min-height:40px}
+.chosenV,.paperV{border-radius:10px;background:var(--bg);border:1px solid var(--line);overflow-wrap:anywhere}.chosenV .btn{flex:none}.docCopy{padding:10px 0}.letterV .msgBar{margin-top:18px}.letterV .vl{margin-block:14px}.paperV{padding:20px;margin:12px 0;line-height:1.65;white-space:pre-wrap}.paperV h3{font-size:18px;margin:12px 0}.paperV small{font-size:13px;color:var(--ink-2)}#letterError{color:var(--err);margin:10px 0;font-size:13px}
+@media(max-width:760px){[data-screen=process] .t td:nth-child(3):before{content:'İşlem · '}.sendSearch{padding:0 0 14px}.sendSearch span{display:none}.sendSearch label{width:100%;background:var(--surface)}.letterV .vpair{gap:0}.letterV .vl{margin:8px 0}.chosenV{padding:10px}.paperPick{gap:7px}.letterV .msgBar{margin-bottom:12px}}
+</style><style>.vitems .vchip{gap:0;padding:0;cursor:default;min-height:36px;border-radius:9px}
+.vchip button{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;background:none;color:inherit;cursor:pointer;font:inherit;min-height:36px;border-radius:8px}
+.vchip .chipEdit{min-width:0;padding:7px 4px 7px 11px;text-align:left;overflow-wrap:anywhere}
+.vchip .chipDelete{flex:none;width:32px;align-self:stretch}
+.vchip .chipDelete svg{width:16px;height:16px;stroke-width:1.75;stroke-linecap:round}
+.vchip .chipDelete:hover{background:var(--err-soft);color:var(--err)}
+.vchip button:focus-visible{outline-offset:-2px}
+.taskGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.taskMenu h3{margin:18px 0 10px;font-size:15px}.taskMenu p{color:var(--ink-2);margin:-4px 0 12px;font-size:13px}
+.taskPick{font:500 13px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:9px;min-height:48px;display:flex;align-items:center;justify-content:space-between;padding:10px 14px;cursor:pointer;text-align:left;gap:7px}
+.taskPick small{font-size:18px;color:var(--ink-2)}.taskPick.assigned small{font-size:12px;color:var(--brand-ink)}
+.taskPick.assigned{background:var(--brand-soft);border-color:transparent}.taskPick:hover{border-color:var(--brand-ink)}
+.modal:has(.taskMenu){width:610px}.modal .mh .taskBack{flex:none;gap:4px;padding-inline:8px}.taskBack svg{width:16px;height:16px}
+.modal .mh h2{min-width:0}.modal .mh button{flex:none}
+@media(max-width:540px){.taskGrid{grid-template-columns:1fr;gap:6px}.taskPick{min-height:42px;padding:8px 12px}.vchip .chipDelete{width:38px;min-height:40px}.modal .mh:has(.taskBack){gap:5px;padding:12px}.modal .mh:has(.taskBack) h2{font-size:15px}}
 </style></head>
 <body>
 
@@ -2000,7 +2027,7 @@ const amHash=t=>[...String(t)].reduce((a,c)=>(a*31+c.charCodeAt(0))%997,7);
 const amFromVindy=r=>({id:'v'+r.id,src:'vindy',org:r.org,plat:r.org==='Champs'&&VINDY_SAHIP[r.ag]==='champs'?1:0,ad:r.ad,kanal:'vindy',tet:r.tet,olay:r.olay,havuz:r.havuz,adim:r.adim,zaman:r.zaman,kosul:r.kosul||[],ag:r.ag,dil:r.dil||['TR'],aktif:r.aktif});
 const amFromPools=()=>{const out=[];POOLS.forEach(p=>{const org=p.proje&&PPROJ[p.proje]?PPROJ[p.proje].org:p.org;(p.gorev||[]).forEach((g,i)=>{if(!g)return;const ad=`${p.ad} · ${p.adim[i]}`;
  [['mail','eposta'],['bildirim','bildirim'],['sms','sms'],['call','vindy']].forEach(([k,c])=>{if(g[k]&&g[k]!=='Seçilmedi')out.push({id:`p${p.id}_${i}_${k}`,src:'havuz',pid:p.id,org,ad,kanal:c,tet:'havuz',havuz:p.ad,adim:p.adim[i],kosul:[],sablon:g[k]+(g[k+'Text']?.custom?' · Göreve özel':''),aktif:p.durum==='Aktif'?1:0});});
- if(g.deger&&g.deger!=='Seçilmedi')out.push({id:`p${p.id}_${i}_d`,src:'havuz',pid:p.id,org,ad,kanal:g.kaynak==='Vinter'?'vinter':'deger',tet:'havuz',havuz:p.ad,adim:p.adim[i],kosul:[],sablon:g.deger,aktif:p.durum==='Aktif'?1:0});
+ if(g.deger&&g.deger!=='Seçilmedi')out.push({id:`p${p.id}_${i}_d`,src:'havuz',pid:p.id,org,ad,kanal:g.kaynak==='Vinter'?'vinter':'deger',tet:'havuz',havuz:p.ad,adim:p.adim[i],kosul:[],sablon:g.detail?g.deger+' · '+g.detail:g.deger,aktif:p.durum==='Aktif'?1:0});
  if(g.rules)g.rules.forEach((r,j)=>out.push({id:'vr'+p.id+'_'+i+'_'+j,src:'havuz',pid:p.id,org,ad,kanal:'adim',tet:'havuz',havuz:p.ad,adim:p.adim[i],kosul:[],sablon:ve(sentenceV(p,g,r))+' · '+(r.auto?'otomatik':'İK onayı'),aktif:p.durum==='Aktif'?1:0}));else  if(g.gecis)out.push({id:`p${p.id}_${i}_g`,src:'havuz',pid:p.id,org,ad,kanal:'adim',tet:'havuz',havuz:p.ad,adim:p.adim[i],kosul:[],sablon:`${(gOlay(g.gecis.olay)||[])[1]||g.gecis.olay} → ${g.gecis.hedef} · ${g.gecis.mod==='oto'?'kendisi geçirir':'önerir'}`,aktif:p.durum==='Aktif'?1:0});});});return out;};
 const amAll=()=>AM_RULES.map(r=>Object.assign({src:'merkez'},r)).concat(VINDY_RULES.map(amFromVindy),amFromPools());
 const amVis=r=>!isOrg()||r.org===TENANT_CUST||r.plat;
@@ -2361,9 +2388,9 @@ const CANCEL_SAVE_NEXT=`<button class="btn ghost" onclick="closeModal()">Vazgeç
 
 
 const TASKS_BODY=()=>`<div class="sec f"><h2>Adım görevleri</h2><p class="d">Aday bu adıma taşındığında sırayla tetiklenir. Boş bırakılan görev atlanır.</p>
-${[['1','İletişim',{mail:'Hoş geldin (Manuel)',sms:'hilal30',wa:'tr_acilis (Meta)',vindy:'Karşılama araması (TR) — 4 soru, ~3 dk'}],['2','Mülakat',{mail:'Mülakat daveti',notif:'New Assessment Assigned',bryq:'1742749 – HR Recruiter (English)',vinter:'Müşteri Hizmetleri — Almanca B2 (12 dk)'}],['3','Sözleşme',{mail:'Techsign (Sistem)',notif:'Contract Will Be Sent',doc:'Sözleşme – Hepsiburada (İmza)'}],['4','Eğitim',{notif:'Training Assigned'}]].map(st=>`<div class="acc" style="border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px"><div><span class="ord" style="width:22px;height:22px;border-radius:6px;background:var(--bg);display:grid;place-items:center;font-size:11px;font-weight:500">${st[0]}</span><b>${st[1]}</b><span class="muted">${Object.keys(st[2]).length} görev</span><div class="sp"></div></div><div class="body" style="grid-template-columns:1fr 1fr">
+${[['1','İletişim',{mail:'Hoş geldin (Manuel)',sms:'hilal30',wa:'tr_acilis (Meta)',vindy:'Karşılama araması (TR) — 4 soru, ~3 dk'}],['2','Mülakat',{mail:'Mülakat daveti',notif:'New Assessment Assigned',bryq:'1742749 – HR Recruiter (English)',vinter:'Müşteri Hizmetleri — Almanca B2 (12 dk)'}],['3','Sözleşme',{}],['4','Eğitim',{notif:'Training Assigned'}]].map(st=>`<div class="acc" style="border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px"><div><span class="ord" style="width:22px;height:22px;border-radius:6px;background:var(--bg);display:grid;place-items:center;font-size:11px;font-weight:500">${st[0]}</span><b>${st[1]}</b><span class="muted">${Object.keys(st[2]).length} görev</span><div class="sp"></div></div><div class="body" style="grid-template-columns:1fr 1fr">
  ${F('E-posta şablonu',S(st[2].mail||'Seçilmedi'))}${F('SMS şablonu',S(st[2].sms||'Seçilmedi'))}${F('Panel bildirimi',S(st[2].notif||'Seçilmedi'))}
- ${F('Değerlendirme ata',S(st[2].bryq?'Bryq · '+st[2].bryq:'Seçilmedi'))}${F('Belge ata',S(st[2].doc||'Seçilmedi'))}
+ ${F('Değerlendirme ata',S(st[2].bryq?'Bryq · '+st[2].bryq:'Seçilmedi'))}
  ${F('Vinter mülakat '+badge('Vinter','info'),S(st[2].vinter||'Seçilmedi'),0,st[2].vinter?'Aday linkle video mülakata girer; skor ve özet üye kartına düşer':'')}
  ${F('Koşul (Otomasyon Merkezi)',S('Her aday'),0,'Örn. yalnız Almanca projelerde · Bryq ≥ 60 ise · üye dili EN ise')}
  ${F('Vindy ajanı '+badge('Vindy','brand'),S(st[2].vindy||'Seçilmedi'),0,st[2].vindy?'8 sabit ajandan biri; cevaplar profile işlenir; 3 deneme sonra SMS':'')}
@@ -2727,7 +2754,7 @@ const MT={
  havuzlar:()=>`${MTF([['Adım',['İletişim','Eğitim','Adımsız']]],`<button class="btn p s" onclick="M.bulkPool()">${I.plus} Havuza ekle</button>`)}<table class="t"><thead><tr><th>Havuz</th><th>Adım</th><th>Durum</th><th>Randevu</th><th class="r">Skor</th><th style="width:130px"></th></tr></thead><tbody>${[['Hepsiburada MH — Eylül','4 · Eğitim','Aktif','—',73],['Özkan test2','—','Aktif','13.05.2026 12:00','—'],['özkan test','1 · İletişim','Aktif','13.05.2026 12:00','—'],['Test Havuz 1409 01','1 · İletişim','Aktif','13.05.2026 12:00','—'],['osman','A','Aktif','13.05.2026 12:00','—']].filter(r=>orgOwns(r[0])).map(r=>`<tr><td class="name">${r[0]}</td><td>${r[1]==='—'?'<span class="badge b-warn">Adımsız</span>':r[1]}</td><td>${badge(r[2],'ok')}</td><td class="num muted">${r[3]}</td><td class="r num">${r[4]}</td><td><div class="acts" style="opacity:1"><button class="btn s" style="width:auto;padding:0 8px" onclick="M.bulkStep()">Adım değiştir</button><button onclick="M.removeCandidate('Seden Sarıoğlu Çağpar')" title="Havuzdan çıkar">${I.trash}</button></div></td></tr>`).join('')}</tbody></table>${isOrg()?MT_ORGNOTE():MTNOT(5,9)}`,
  degerlendirmeler:()=>`${MTF([['Kaynak',['Bryq','Vinter','Internal']],['Durum',['Tamamlandı','Bekliyor','Süresi doldu']]],`<button class="btn p s" onclick="M.bulkAssess()">${I.plus} Değerlendirme ata</button>`)}<table class="t"><thead><tr><th>Değerlendirme</th>${MT_ORGH()}<th>Kaynak</th><th>Atandı</th><th>Son tarih</th><th>Durum</th><th class="r">Skor</th><th>Atayan</th></tr></thead><tbody>${[['Müşteri Hizmetleri Marka Elçisi','Bryq','27.04.2026','02.05.2026','Tamamlandı','73 · 82 / 72 / 63','Seden','Hepsiburada'],['Short – General English','Vinter','10.06.2026','15.06.2026','Tamamlandı','B2 · 71','System','Champs'],['13:50 yeni','Internal','09.09.2026','11.09.2026','Süresi doldu','—','System','Glovo Deutschland'],['test anketi seden fontlarla ilgili','Internal','12.09.2026','14.09.2026','Bekliyor','—','Seden','Hepsiburada']].filter(r=>!isOrg()||r[7]===TENANT_CUST).map(r=>`<tr><td class="name">${r[0]}</td>${MT_ORGC(r[7])}<td>${badge(r[1],r[1]==='Bryq'?'brand':r[1]==='Vinter'?'info':'mute')}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td>${badge(r[4],r[4]==='Tamamlandı'?'ok':r[4]==='Bekliyor'?'warn':'err')}</td><td class="r num">${r[5]}</td><td class="muted">${r[6]}</td></tr>`).join('')}</tbody></table>${isOrg()?MT_ORGNOTE():MTNOT(4,7)}`,
  belgeler:()=>`<div class="cb" style="padding-bottom:0"><div class="flow" style="margin-bottom:4px"><span>Atandı</span><i>→</i><span>Yüklendi / İmzalandı / Okundu</span><i>→</i><span class="ai">${I.shield.replace('<svg','<svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"')} Akıllı doğrulama</span><i>→</i><span class="on">İnsan onayı</span><i>→</i><span>Onaylandı</span><span class="muted" style="background:none;padding-left:8px">Doğrulama uyarısız ise onay tek tık; uyarı varsa inceleme zorunlu</span></div></div>
- ${MTF([['Tip',['Yükle','İmza','Oku']],['Durum',['Uploaded','Signed','Okundu','Onaylandı']],['Doğrulama',['Uyarı var~uyarı','Temiz~temiz','Techsign geçerli']]],`<button class="btn p s" onclick="assignV('İmzala',true)">${I.plus} Belge ata</button>`,'8px 16px 0')}
+ ${MTF([['Tip',['Yükle','İmza','Oku']],['Durum',['Uploaded','Signed','Okundu','Onaylandı']],['Doğrulama',['Uyarı var~uyarı','Temiz~temiz','Techsign geçerli']]],`<button class="btn p s" onclick="assignV('İmzala',true)">${I.plus} Belge gönder</button>`,'8px 16px 0')}
  <table class="t"><thead><tr><th>Belge</th><th>Proje</th><th>Tip</th><th class="r">Sürüm</th><th>Atandı</th><th>Tamamlandı</th><th>Doğrulama</th><th>Durum</th><th style="width:150px"></th></tr></thead><tbody>
   <tr><td class="name">Kimlik fotoğrafı</td><td class="muted">Ortak</td><td>${badge('Yükle','mute')}</td><td class="r num">2</td><td class="num">08.09 11:00</td><td class="num">09.09 08:12</td><td><span class="badge b-warn" style="cursor:pointer" onclick="M.docVerify()"><i></i>1 uyarı · 6/7</span></td><td>${badge('Uploaded · insan onayı','warn')}</td><td><div class="acts" style="opacity:1"><button class="btn s p" style="width:auto;padding:0 8px" onclick="M.docVerify()">İncele</button></div></td></tr>
   <tr><td class="name">Seden Test – reddet tekrar talep et</td><td class="muted">Müşteri Hizmetleri</td><td>${badge('İmza','mute')}</td><td class="r num">1</td><td class="num">28.08 17:11</td><td class="num">28.08 19:00</td><td><span class="badge b-ok"><i></i>Techsign geçerli</span></td><td>${badge('Signed','ok')}</td><td><div class="acts" style="opacity:1"><button class="btn s" style="width:auto;padding:0 8px" onclick="M.confirm('Belgeyi onayla','İmza Techsign tarafında geçerli; belge onaylanacak, üyeye Approved Document bildirimi gider.','Onayla')">Onayla</button></div></td></tr>
@@ -3145,8 +3172,8 @@ const msgKeyV=()=> 'canV2.messages.1.'+(isOrg()?TENANT_CUST:'platform')
 function savedMsgV(){try{return JSON.parse(sessionStorage.getItem(msgKeyV()))||[]}catch{return []}}
 function catalogV(k){return [...savedMsgV().filter(m=>m.k===k),...messageBase[k].map(([name,subject,body])=>({name,subject,body,k}))]}
 let editorV
-function openMsgV(i,k,name,setup=false){
- const g=setup?{}:vf().gorev[i],list=catalogV(k),base=list.find(m=>m.name===(name||g[k]))||list[0],prior=!name&&g[k+'Text']||base
+function openMsgV(i,k,name,setup=false,note){
+ const g=setup?{}:vf().gorev[i],list=catalogV(k),base=note?.base||list.find(m=>m.name===(name||g[k]))||list[0],prior=note?.prior||!name&&g[k+'Text']||base
  editorV={i,k,setup,base,prior}
  const mail=k==='mail'
  const content='<div class="vfields msgV">'+(setup?'<div class="vbox">'+ve(base.name)+'</div>':selectV('Şablon',list.map(m=>m.name),base.name,'switchMsgV(this.value)','vsel'))+
@@ -3157,6 +3184,8 @@ function openMsgV(i,k,name,setup=false){
  '<details class="msgSample" '+(mail?'':'open')+'><summary>Örnek aday önizlemesi</summary><div id="msgPreview"></div></details>'+
  '<div id="msgOptions" hidden><label class="msgCheck"><input type="checkbox" id="msgNew" onchange="refreshMsgV()"> Yeni şablon olarak kaydet</label><div id="msgNaming">'+inpV('Yeni şablon adı','msgName','','text','maxlength="80" placeholder="Örn. İzmir ekibi mülakat daveti" oninput="refreshMsgV()"')+'</div></div><div class="msgHelp" id="msgHelp"></div><div role="alert" id="msgError"></div></div>'
  modal((setup?'Kurulum':ve(vf().adim[i]))+' · '+specs[k][0],content,(!setup&&keysV(g).includes(k)?btn('Görevi kaldır','saveTaskV(true)','ghost'):'')+spaceV+backV+'<button class="btn p" id="msgApply" onclick="applyMsgV()">Uygula</button>')
+ if(!setup)backArrowV()
+ if(note){dEl('msgNew').checked=note.create;dEl('msgName').value=note.name||''}
  const root=document.querySelector('.msgV');root.querySelectorAll('textarea,#msgSubject').forEach(e=>e.onfocus=()=>editorV.focus=e)
  if(setup){document.getElementById('msgNew').checked=true;root.querySelector('.msgCheck').hidden=true}
  refreshMsgV()
@@ -3200,17 +3229,17 @@ mail:['E-posta',PT_MAIL.slice(1).filter(t=>!t.includes('Techsign')),'İletişim'
 sms:['SMS',PT_SMS.slice(2).concat('Başvuru alındı'),'İletişim'],
 bildirim:['Panel bildirimi',['Yeni değerlendirme atandı','İmza bekleyen sözleşme','Belge talebi'],'İletişim'],
 call:['Vindy araması',['Ön bilgilendirme','Projeye ilgi sorgusu','Hatırlatma'],'İletişim'],
-deger:['Değerlendirme',['Dil değerlendirmesi','Yetkinlik mülakatı','Teknik mülakat','Donanım testi'],'Değerlendirme'],
+deger:['Değerlendirme',['Teknik değerlendirme','Yetkinlik değerlendirmesi','Dil değerlendirmesi','Donanım değerlendirmesi','Anket'],'Değerlendirme'],
 }
-const templatesV={'Dil değerlendirmesi':['İngilizce','Almanca','Fransızca'],'Yetkinlik mülakatı':['Vindy · Telefon mülakatı','Video · Müşteri iletişimi'],'Teknik mülakat':['Video · Teknik destek','Vindy · Telefon mülakatı'],'Donanım testi':['Bilgisayar ve bağlantı'],İmzala:['İş sözleşmesi','Gizlilik sözleşmesi'],Yükle:['İkametgâh','Diploma'],Oku:['Çalışma ilkeleri','Bilgi güvenliği metni']}
-let uidV=100, flowId=912301, draftV, taskV,ruleV, docView=0
+const templatesV={'Anket':['Aday deneyimi','Çalışma tercihleri','Ön görüşme anketi'],'Dil değerlendirmesi':['İngilizce','Almanca','Fransızca'],'Yetkinlik değerlendirmesi':['Vindy · Telefon mülakatı','Video · Müşteri iletişimi'],'Teknik değerlendirme':['Video · Teknik destek','Vindy · Telefon mülakatı'],'Donanım değerlendirmesi':['Bilgisayar ve bağlantı'],İmzala:['İş sözleşmesi','Gizlilik sözleşmesi'],Yükle:['İkametgâh','Diploma'],Oku:['Çalışma ilkeleri','Bilgi güvenliği metni']}
+let uidV=100, flowId=912301, draftV, taskV,ruleV, docView=3
 const keysV=g=>Object.keys(specs).filter(k=>g[k]&&g[k]!=='Seçilmedi')
 const captionV=(g,k)=>k==='deger'?`${g.deger} · ${g.detail||'Genel'}`:['mail','sms'].includes(k)?specs[k][0]+' · '+(g[k+'Text']?.custom?'Göreve özel':g[k].replace(/ \((Manuel|Sistem)\)$/,'')):specs[k][0]
 const makeV=(k,op,v,to,auto=false)=>({k,op,v:String(v),to,auto})
 const exampleV={...structuredClone(POOLS[0]),id:flowId,ad:'İngilizce müşteri temsilcisi',adim:['İlk görüşme','İngilizce mülakat','Donanım kontrolü','Sözleşme','İşe hazır'],say:[3,2,1,1,0],oneri:0,gorev:pGorev(5,{
 0:{call:'Ön bilgilendirme',sms:'Başvuru alındı',rules:[makeV('call','=','Ulaşıldı',2)]},
 1:{deger:'Dil değerlendirmesi',detail:'İngilizce',mail:'Mülakat daveti (Manuel)',bildirim:'Yeni değerlendirme atandı',rules:[makeV('score','≥',80,3,true),makeV('score','<',80,1)]},
-2:{deger:'Donanım testi',detail:'Bilgisayar ve bağlantı',rules:[makeV('hardware','=','Yeterli',4,true)]},
+2:{deger:'Donanım değerlendirmesi',detail:'Bilgisayar ve bağlantı',rules:[makeV('hardware','=','Yeterli',4,true)]},
 3:{rules:[]}})}
 exampleV.gorev.forEach((g,i)=>{g.uid=i+1;g.rules??=[]})
 POOLS.unshift(exampleV)
@@ -3218,9 +3247,9 @@ const questionsV=PQ.filter(q=>q[1]==='liste'&&!/şehir/.test(q[0])).map(q=>[q[0]
 function sourcesV(g){
 let a={}
 if(g.deger&&g.deger!=='Seçilmedi'){
-if(g.deger==='Donanım testi')a.hardware=['Donanım sonucu',['Yeterli','Yetersiz'],'Test sonuçlandığında']
-else a.score=[g.deger+' · Skor',null,'Değerlendirme sonuçlandığında']
-a.status=['Değerlendirme durumu',['Tamamlandı','Süresi doldu'],'Durum değiştiğinde']}
+if(g.deger==='Donanım değerlendirmesi')a.hardware=['Donanım sonucu',['Yeterli','Yetersiz'],'Test sonuçlandığında']
+else if(g.deger!=='Anket')a.score=[g.deger+' · Skor',null,'Değerlendirme sonuçlandığında']
+a.status=[g.deger==='Anket'?'Anket durumu':'Değerlendirme durumu',['Tamamlandı','Süresi doldu'],'Durum değiştiğinde']}
 if(g.call)a.call=['Vindy araması',['Ulaşıldı','Ulaşılamadı','Reddetti'],'Arama sonuçlandığında']
 a.city=['Üye · Şehir',['İzmir','İstanbul','Ankara','Kocaeli','Bursa','Antalya'],'Aşamaya girişte']
 a.days=['Bekleme süresi · Gün',null,'Her gün']
@@ -3230,7 +3259,7 @@ function normalizeV(f){
 f.gorev.forEach((g,i)=>g.uid??=++uidV)
 f.gorev.forEach((g,i)=>{if(g.rules)return
 let x=g.gecis;g.rules=[]
-if(g.deger!=='Seçilmedi'){g.detail=g.deger;g.deger='Yetkinlik mülakatı'}
+if(g.deger!=='Seçilmedi'){g.detail=g.deger;g.deger='Yetkinlik değerlendirmesi'}
 if(x){let target=f.gorev[f.adim.indexOf(x.hedef)]?.uid
 if(x.olay.startsWith('vindy'))g.call='Ön bilgilendirme'
 let pair=({deger:['score',x.esik],gun:['days',x.esik],vindy_ok:['call','Ulaşıldı'],vindy_no:['call','Ulaşılamadı']})[x.olay]
@@ -3244,24 +3273,56 @@ function renderV(f,isRule=false){
 normalizeV(f);draftV=f
 return `<div class="vflow"><div class="vh"><div><h2>${isRule?'Aday ne zaman ilerlesin?':'Aday aşamaya girince ne yapılsın?'}</h2><p>${isRule?'İlk eşleşen kural çalışır. Eşleşme yoksa aday bulunduğu aşamada kalır.':'Yalnızca ihtiyacın olan görevleri ekle. Her aşamada bir değerlendirme seçebilirsin.'}</p></div>${btn('<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3l11 7-11 7Z"/></svg> Akışı dene','tryV(1 < vf().adim.length ? 1 : 0)','vtry')}</div>
 <div class="vlabels"><span>Aşama</span><span>${isRule?'Koşul ve hedef':'Girişte çalışacak görevler'}</span></div>
-${f.adim.map((n,i)=>{let g=f.gorev[i],ks=keysV(g);return `<div class="vrow"><div class="vstage"><i>${i+1}</i><strong>${ve(n)}</strong></div><div class="vitems">${isRule?(g.rules.map((r,j)=>`<div class="vrule ${invalidV(f,g,r)?'verror':''}"><button onclick="editRuleV(${i},${j})"><small>${j+1}.</small> ${ve(sentenceV(f,g,r))} ${badge(invalidV(f,g,r)?'Düzelt':r.auto?'Otomatik':'İK onayı',invalidV(f,g,r)?'err':r.auto?'ok':'warn')}</button>${j?btn('↑',`moveV(${i},${j})`,'s ghost'):''}</div>`).join('')||'<span class="muted">Elle ilerletilir</span>'):(ks.map(k=>`<button class="vchip ${k}" title="${ve(g[k])} · Düzenle" onclick="editTaskV(${i},'${k}')">${({mail:I.mail,sms:I.sms,bildirim:I.bell,call:I.phone,deger:I.test,doc:I.doc})[k]||'•'} ${ve(captionV(g,k))}</button>`).join('')||'<span class="muted">Görev yok</span>')}</div><div>${btn(isRule?'+ Kural ekle':'+ Görev ekle',isRule?`editRuleV(${i})`:`editTaskV(${i})`,'s')}</div></div>`}).join('')}
-<div class="vnote">${isRule?'Önerilen geçişler İK onayını bekler. Kurallar havuzda düzenlenir ve kaydedilince Otomasyon’da listelenir.':'Her aşamaya bir değerlendirme ve birden fazla iletişim kanalı ekleyebilirsin.'} ${isRule?btn('Profil sorusu ekle','questionV()','ghost s'):''}</div></div>`}
-function editTaskV(i,k='',first='',orig=k){
-let g=vf().gorev[i],picked=first||(k&&g[k]!=='Seçilmedi'?g[k]:'')||specs[k]?.[1][0]
-taskV={i,k,orig}
-if(k==='mail'||k==='sms')return openMsgV(i,k)
-let opt=k?[...new Set([...specs[k][1],picked])]:[]
-let panel=k?selectV(k==='deger'?'Değerlendirme türü':'Şablon',opt,picked,`editTaskV(${i},'${k}',this.value,'${orig}')`,'vsel')+(templatesV[picked]?selectV('Uygulama',[...new Set([...templatesV[picked],...(picked===g.deger&&g.detail?[g.detail]:[])])],g.detail,'','vdetail'):'')+`<div class="vbox">${k==='deger'?'Bu aşamadaki tek değerlendirme bu olacak. Vindy telefon mülakatı da bu sınıra dahildir.':k==='call'?'Bilgilendirme araması yapılır. Telefon mülakatı için Değerlendirme seç.':'Aday bu aşamaya geldiğinde seçilen görev otomatik çalışır.'}</div>`:
-['İletişim','Değerlendirme'].map(group=>`<h3>${group}</h3><div class="vchoices">${Object.entries(specs).filter(([a,b])=>b[2]===group).map(([a,b])=>btn(b[0]+(keysV(g).includes(a)?' · Düzenle':' ＋'),`editTaskV(${i},'${a}')`)).join('')}</div>`).join('')
-modal(`${ve(vf().adim[i])} · ${k?specs[k][0]:'Görev ekle'}`,`<div class="vfields">${panel}</div>`,(k&&keysV(g).includes(k)?btn('Görevi kaldır','saveTaskV(true)','ghost'):'')+spaceV+backV+(k?btn('Uygula','saveTaskV(false)','p'):''))}
+${f.adim.map((n,i)=>{let g=f.gorev[i],ks=keysV(g);return `<div class="vrow"><div class="vstage"><i>${i+1}</i><strong>${ve(n)}</strong></div><div class="vitems">${isRule?(g.rules.map((r,j)=>`<div class="vrule ${invalidV(f,g,r)?'verror':''}"><button onclick="editRuleV(${i},${j})"><small>${j+1}.</small> ${ve(sentenceV(f,g,r))} ${badge(invalidV(f,g,r)?'Düzelt':r.auto?'Otomatik':'İK onayı',invalidV(f,g,r)?'err':r.auto?'ok':'warn')}</button>${j?btn('↑',`moveV(${i},${j})`,'s ghost'):''}</div>`).join('')||'<span class="muted">Elle ilerletilir</span>'):(ks.map(k=>chipTaskV(i,k,g)).join('')||'<span class="muted">Görev yok</span>')}</div><div>${btn(isRule?'+ Kural ekle':'+ Görev ekle',isRule?`editRuleV(${i})`:`editTaskV(${i})`,'s')}</div></div>`}).join('')}
+<div class="vnote">${isRule?'Önerilen geçişler İK onayını bekler. Kurallar havuzda düzenlenir ve kaydedilince Otomasyon’da listelenir.':'Görevi düzenlemek için adına, kaldırmak için yanındaki × işaretine tıkla.'} ${isRule?btn('Profil sorusu ekle','questionV()','ghost s'):''}</div></div>`}
+let taskNotesV={}
+function chipTaskV(i,k,g){
+ let label=ve(captionV(g,k)),icon=({mail:I.mail,sms:I.sms,bildirim:I.bell,call:I.phone,deger:I.test})[k]
+ return `<span class="vchip ${k}"><button type="button" class="chipEdit" title="${ve(g[k])} · Düzenle" onclick="editTaskV(${i},'${k}')">${icon}<span>${label}</span></button><button type="button" class="chipDelete" title="Görevi kaldır" aria-label="${label} görevini kaldır" onclick="taskV={i:${i},k:'${k}'};saveTaskV(true)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8m0-8-8 8"/></svg></button></span>`
+}
+function taskBackV(){
+ const {i,k}=taskV
+ if(k==='mail'||k==='sms')taskNotesV[k]={base:editorV.base,prior:msgValueV(),name:valV('msgName'),create:dEl('msgNew').checked}
+ else taskNotesV[taskV.picked||k]=valV(k==='deger'?'vdetail':'vsel')
+ editTaskV(i,'','',true)
+}
+function backArrowV(){
+ const h=document.querySelector('#modal .mh')
+ h.insertAdjacentHTML('afterbegin','<button class="btn s taskBack" type="button" onclick="taskBackV()" title="Görev seçimine dön" aria-label="Görev seçimine dön">'+I.back+' Geri</button>')
+}
+function editTaskV(i,k='',first='',keep=false){
+ const g=vf().gorev[i],has=key=>keysV(g).includes(key),isEval=k==='deger'
+ if(!keep)taskNotesV={}
+ const picked=isEval?first||(has(k)?g.deger:specs.deger[1][0]):''
+ taskV={i,k,picked}
+ if(k==='mail'||k==='sms')return openMsgV(i,k,undefined,false,taskNotesV[k])
+ if(!k){
+ const choice=(key,label,ix=-1)=>{
+ let active=has(key)&&(ix<0||label===g.deger)
+ let action=ix<0?`editTaskV(${i},'${key}','',true)`:`editTaskV(${i},'deger',specs.deger[1][${ix}],true)`
+ return `<button class="taskPick ${active?'assigned':''}" onclick="${action}"><span>${label}</span><small>${active?'Düzenle':'+'}</small></button>`
+ }
+ modal(ve(vf().adim[i])+' · Görev ekle',`<div class="vfields taskMenu"><h3>İletişim</h3><div class="taskGrid">${Object.keys(specs).filter(a=>a!=='deger').map(a=>choice(a,specs[a][0])).join('')}</div><h3>Değerlendirme</h3><p>Bu aşama için bir tür seçebilirsin.</p><div class="taskGrid">${specs.deger[1].map((n,x)=>choice('deger',n,x)).join('')}</div></div>`,backV)
+ return
+ }
+ const current=isEval?g.deger===picked&&g.detail:has(k)&&g[k]
+ const options=[...new Set([...(isEval?templatesV[picked]:specs[k][1]),...(current?[current]:[])])]
+ const label=isEval?({'Anket':'Anket şablonu','Dil değerlendirmesi':'Dil','Donanım değerlendirmesi':'Test'}[picked]||'Mülakat şablonu'):'Şablon'
+ const info=isEval&&has(k)&&g.deger!==picked?'Uyguladığında bu aşamadaki “'+ve(g.deger)+'” yerine “'+ve(picked)+'” kullanılacak.':picked==='Anket'?'Geçiş kurallarında anketin tamamlanma durumunu kullanabilirsin.':k==='call'?'Telefon mülakatı için teknik veya yetkinlik değerlendirmesini seç.':'Aday bu aşamaya geldiğinde görev otomatik başlar.'
+ modal(ve(vf().adim[i])+' · '+(picked||specs[k][0]),selectV(label,options,taskNotesV[picked||k]||current||options[0],'',isEval?'vdetail':'vsel')+'<div class="vbox">'+info+'</div>',(has(k)&&(!isEval||g.deger===picked)?btn('Görevi kaldır','saveTaskV(true)','ghost'):'')+spaceV+backV+btn('Uygula','saveTaskV(false)','p'))
+ backArrowV()
+}
 function saveTaskV(remove){
-let {i,k}=taskV,g=vf().gorev[i],copy={...g}
-copy[k]=remove?(k==='call'?'':'Seçilmedi'):valV('vsel')
-if(remove)delete copy[k+'Text']
-if(k==='deger')copy.detail=valV('vdetail')
-let bad=copy.rules.filter(r=>invalidV(vf(),copy,r))
-if(bad.length&&!confirm(`${bad.length} geçiş kuralı artık geçerli olmayacak. Bu kurallar da kaldırılsın mı?`))return
-copy.rules=copy.rules.filter(r=>!bad.includes(r));vf().gorev[i]=copy;route()}
+ const {i,k,picked}=taskV,g=vf().gorev[i],copy={...g}
+ copy[k]=remove?(k==='call'?'':'Seçilmedi'):k==='deger'?picked:valV('vsel')
+ if(remove)delete copy[k+'Text']
+ if(k==='deger')copy.detail=remove?'':valV('vdetail')
+ const bad=g.rules.filter(r=>sourcesV(g)[r.k]&&!sourcesV(copy)[r.k])
+ const apply=()=>{const y=window.scrollY;copy.rules=g.rules.filter(r=>!bad.includes(r));vf().gorev[i]=copy;route();window.scrollTo(0,y)}
+ if(!bad.length)return apply()
+ modal('Bağlı geçiş kuralları',`<div class="vfields"><p>“${ve(captionV(g,k))}” görevini ${remove?'kaldırırsan':'değiştirirsen'} şu kurallar da kaldırılacak.</p>${bad.map(r=>'<div class="vbox">'+ve(sentenceV(vf(),g,r))+'</div>').join('')}</div>`,backV+'<button class="btn p" id="confirmTaskV">'+(remove?'Görevi ve kuralları kaldır':'Değişikliği uygula')+'</button>')
+ dEl('confirmTaskV').onclick=apply
+}
 function moveV(i,j){let a=vf().gorev[i].rules;[a[j-1],a[j]]=[a[j],a[j-1]];route()}
 function questionV(){modal('Profil sorusu ekle',inpV('Soru','qName','')+inpV('Yanıtlar · Virgülle ayır','qList','Evet, Hayır')+'<div class="vbox">Yeni soru bu oturumda tüm aşamalarda koşul olarak seçilebilir.</div>',backV+btn('Ekle','addQuestionV()','p'))}
 function addQuestionV(){let n=valV('qName'),l=[...new Set(valV('qList').split(',').map(t=>t.trim()).filter(Boolean))];if(!n||l.length<2)return toast('Bir soru ve en az iki farklı yanıt gir');questionsV.push([n,l]);route();toast('Profil sorusu koşullara eklendi')}
@@ -3289,9 +3350,9 @@ function testRuleV(i){
 let f=vf(),g=f.gorev[i],r=g.rules.find(x=>{let v=valV('sim'+x.k);return v!=null&&v!==''&&!(x.k==='score'&&(+v<0||+v>100))&&({'>':+v>+x.v,'<':+v<+x.v,'≥':+v>=+x.v,'≤':+v<=+x.v,'=':v===x.v,'≠':v!==x.v})[x.op]})
 let j=r?f.gorev.findIndex(t=>t.uid==r.to):-1
 document.getElementById('vResult').innerHTML=(r?`<b>${g.rules.indexOf(r)+1}. kural eşleşti · ${ve(targetV(f,r))}</b><p>${r.auto?'Aday otomatik geçer.':'İK onaylayana kadar aday bu aşamada kalır.'}</p>`+btn(r.auto?'Sonraki aşamayı dene':'Onayı simüle et',`tryV(${j})`):'<b>Aday burada kalır</b><p>Otomatik geçiş yok. İK elle ilerletebilir.</p>')}
-const papersV=[['Deniz Kaya','İş sözleşmesi',0,'İmzala'],['Ece Yıldız','Gizlilik sözleşmesi',0,'İmzala'],['Selin Akın','Diploma',1,'Yükle'],['Mert Demir','İkametgâh',1,'Yükle'],['Işıl Koç','Çalışma ilkeleri',2,'Oku'],['Arda Acar','İş sözleşmesi',2,'İmzala'],['Duru Demir','Diploma',3,'Yükle']].map(([name,paper,state,type])=>({name,paper,state,type,pool:exampleV.ad,org:'Hepsiburada'}))
+const papersV=[['Deniz Kaya','İş sözleşmesi',2,'İmzala'],['Ece Yıldız','Gizlilik sözleşmesi',3,'İmzala'],['Selin Akın','Diploma',1,'Yükle'],['Mert Demir','İkametgâh',1,'Yükle'],['Işıl Koç','Çalışma ilkeleri',2,'Oku'],['Arda Acar','İş sözleşmesi',2,'İmzala'],['Duru Demir','Diploma',3,'Yükle']].map(([name,paper,state,type])=>({name,paper,state,type,org:'Hepsiburada'}))
 function docsV(n){docView=n;go('process')}
-const docTabs=['Hazırlanacaklar','Onay bekleyenler','Üyeden beklenenler','Tüm belgeler']
+const docTabs=['Tamamlananlar','İnceleme bekleyen','Üyeden beklenen','Tüm gönderimler']
 let uxObserver;
 function uxTables(){
  uxObserver?.disconnect();
@@ -3303,22 +3364,71 @@ function uxTables(){
   t.before(hint,wrap);wrap.append(t);uxObserver.observe(wrap);
  });
 }
-function docPageV(){let list=papersV.filter(d=>!isOrg()||d.org===TENANT_CUST)
-return `<div class="head"><div><h1>Belge Yönetimi</h1><div class="sub">Üyelere tek tek belge ata, imza ve yükleme durumlarını takip et.</div></div>${spaceV}${btn('Belge kütüphanesi',"go('doclib')")}${btn('+ Belge ata','assignV()','p')}</div>
-<div class="vnote">İmzaya gidecek belgeleri önce hazırla ve önizle. Bu örnekte gerçek gönderim yapılmaz. ${btn('Havuza dön ↗','openV(4)','s')}</div><div class="tabs vx">${docTabs.map((t,i)=>`<button class="${i===docView?'on':''}" onclick="docsV(${i})">${t}<span class="n">${list.filter(d=>i===3||d.state===i).length}</span></button>`).join('')}</div>
-<div class="card" style="overflow:auto"><table class="t"><thead><tr>${['Üye','Belge','Havuz','Durum','İşlem'].map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${list.filter(d=>docView===3||d.state===docView).map(d=>{let i=papersV.indexOf(d);return `<tr><td class="name">${ve(d.name)}</td><td>${ve(d.paper)}<div class="muted">${d.type}</div></td><td>${ve(d.pool)}</td><td>${badge(['Hazırlanacak','İncele',({İmzala:'İmza bekliyor',Oku:'Okunacak',Yükle:'Yüklenecek'})[d.type],'Tamamlandı'][d.state],['warn','info','mute','ok'][d.state])}</td><td>${[btn('Hazırla',`prepareV(${i})`,'s'),btn('İncele',`reviewV(${i})`,'s'),btn('Yanıtı simüle et',`changeDocV(${i},${d.type==='Yükle'?1:3})`,'s'),'✓'][d.state]}</td></tr>`}).join('')||'<tr><td colspan="5">Bu listede bekleyen belge yok.</td></tr>'}</tbody></table></div>`}
-function assignV(t='İmzala',personal=false){
- const n=personal?members[window._mi??1][0]:valV('vMember')
- const who=personal?'<div class="vbox">Üye · <strong>'+ve(n)+'</strong></div>':selectV('Üye',[...new Set(['Alper Test','Deniz Kaya','Ece Yıldız',...members.map(m=>m[0])])],n,'','vMember')
- modal('Üyeye belge ata',who+selectV('İşlem',['İmzala','Oku','Yükle'],t,'assignV(this.value,'+personal+')','vType')+selectV('Şablon',templatesV[t],'','','vPaper')+'<div class="vbox">'+(t==='İmzala'?'Sözleşmeyi üye için hazırlayıp önizledikten sonra imzaya gönderebilirsin.':'Bu işlem yalnızca seçilen üyeye ait bir örnek kayıt oluşturur.')+'</div>',backV+btn(t==='İmzala'?'Hazırlamaya al':'Atamayı simüle et','addDocV('+personal+')','p'))}
-function addDocV(personal){
- let state=valV('vType')==='İmzala'?0:2,mid=personal?(window._mi??1):members.findIndex(m=>m[0]===valV('vMember'))
- papersV.unshift({mid,name:personal?members[mid][0]:valV('vMember'),type:valV('vType'),paper:valV('vPaper'),state,pool:'Tekil atama',org:isOrg()?TENANT_CUST:'Champs'})
- if(personal){mtab('belgeler');toast(state===0?'Belge hazırlama listesine eklendi':'Üyeye belge atandı')}else docsV(state)}
-function prepareV(i){let d=papersV[i];modal('Sözleşme hazırla',`<div class="vbox">${ve(d.name)} · ${ve(d.paper)}<br>${ve(d.pool)}</div>`+inpV('Unvan','jobV',d.job||'Müşteri temsilcisi')+inpV('Başlangıç tarihi','dateV',d.date||'','date')+inpV('Ücret · TL','feeV',d.fee||'','number'),backV+btn('Önizle',`previewV(${i})`,'p'))}
-function previewV(i){let d=papersV[i];if(!valV('jobV')||!valV('dateV')||!(+valV('feeV')>0))return toast('Unvan, tarih ve ücret gir')
-Object.assign(d,{job:valV('jobV'),fee:valV('feeV'),date:valV('dateV')})
-modal('İmza öncesi kontrol',`<div class="vbox"><small>ÖRNEK BELGE · ${ve(d.pool)}</small><h2>${ve(d.paper)}</h2><p>${ve(d.name)} · ${ve(d.job)}</p><p>Başlangıç ${d.date} · ${Number(d.fee).toLocaleString('tr-TR')} TL</p></div>Bu işlem yalnızca örnek kaydı imza bekliyor durumuna taşır.`,btn('Geri',`prepareV(${i})`)+btn('İmzaya gönderimi simüle et',`changeDocV(${i},2)`,'p'))}
+const paperNamesV={İmzala:'İmza',Oku:'Okuma',Yükle:'Yükleme'}
+const docLibV=[
+ ['İş sözleşmesi','İmzala','Çalışma koşullarınızı inceleyip sözleşmenizi imzalayın.'],
+ ['Gizlilik sözleşmesi','İmzala','Proje kapsamında paylaşılan bilgileri gizli tutmayı kabul ediyorum.'],
+ ['Diploma','Yükle','Diplomanızın okunaklı bir kopyasını yükleyin.'],
+ ['İkametgâh','Yükle','Güncel yerleşim yeri belgenizi yükleyin.'],
+ ['Çalışma ilkeleri','Oku','Çalışma saatlerinize uyun ve müşteri bilgilerini gizli tutun.'],
+ ['Bilgi güvenliği metni','Oku','Hesap bilgilerinizi kimseyle paylaşmayın.'],
+ ['Gizlilik metni','Oku','Proje bilgileri yalnızca yetkili kişilerle paylaşılabilir.'],
+ ['Kimlik fotoğrafı','Yükle','Geçerli kimlik belgenizin fotoğrafını yükleyin.'],
+ ['Sözleşme – Glovo','İmzala','Proje sözleşmesini inceleyip imzalayın.'],
+ ['07APR imzalanacak belge','İmzala','Örnek imza metni.'],
+ ['07Apr Okunacak belge','Oku','Örnek okuma metni.'],
+ ['07Apr Yüklenecek belge','Yükle','İstenen belgeyi yükleyin.']]
+const normDocV=s=>s.trim().toLocaleLowerCase('tr').replaceAll('ı','i').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+const dEl=id=>document.getElementById(id)
+let letterV
+function docStatusV(d){return ['Hazırlanacak','İnceleme bekliyor',({İmzala:'İmza bekliyor',Oku:'Okuma bekliyor',Yükle:'Yükleme bekliyor'})[d.type],'Tamamlandı'][d.state]}
+function docPageV(){
+ const list=papersV.filter(d=>!isOrg()||d.org===TENANT_CUST)
+ return `<div class="head"><div><h1>Belge Yönetimi</h1><div class="sub">Üyelere belge gönder, yanıtları takip et ve yüklenen dosyaları incele.</div></div>${spaceV}${btn('+ Belge gönder','assignV()','p')}</div>
+ <div class="tabs vx">${[3,2,1,0].map(i=>`<button class="${i===docView?'on':''}" onclick="docsV(${i})">${docTabs[i]}<span class="n">${list.filter(d=>i===3||d.state===(i||3)).length}</span></button>`).join('')}</div>
+ <div class="card"><div class="sendSearch"><label>${I.search||''}<input type="search" placeholder="Üye veya belge ara" aria-label="Gönderimlerde ara" oninput="filterSentV(this.value)"></label><span class="muted">Örnek gönderimler</span></div><table class="t"><thead><tr>${['Üye','Belge','İşlem türü','Durum','İşlem'].map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${list.filter(d=>docView===3||d.state===(docView||3)).map(d=>{let i=papersV.indexOf(d);return `<tr data-sent="${ve(d.name+' '+d.paper)}"><td class="name">${ve(d.name)}</td><td>${ve(d.paper)}</td><td>${paperNamesV[d.type]}</td><td>${badge(docStatusV(d),['warn','info','warn','ok'][d.state])}</td><td>${btn(d.state===1?'İncele':'Görüntüle',d.state===1?'reviewV('+i+')':'viewSentV('+i+')','s')}</td></tr>`}).join('')}</tbody></table><div id="sentEmpty" class="dempty" ${list.some(d=>docView===3||d.state===(docView||3))?'hidden':''}>Gönderim bulunamadı.</div></div>`
+}
+function filterSentV(q){let n=0;document.querySelectorAll('[data-sent]').forEach(e=>{e.hidden=!normDocV(e.dataset.sent).includes(normDocV(q));if(!e.hidden)n++});dEl('sentEmpty').hidden=!!n}
+function paperBodyV(d){return '<div class="paperV"><small>'+ve(paperNamesV[d.type])+' · '+ve(d.name)+'</small><h3>'+ve(d.paper)+'</h3><div>'+ve(d.text||docLibV.find(t=>t[0]===d.paper)?.[2]||'')+'</div>'+(d.job?'<p>'+ve(d.job)+' · '+ve(d.date.split('-').reverse().join('.'))+' · '+Number(d.fee).toLocaleString('tr-TR')+' TL</p>':'')+'</div>'}
+function viewSentV(i){let d=papersV[i];modal('Gönderim detayı','<div class="vfields">'+paperBodyV(d)+'<p>'+ve(docStatusV(d))+'</p></div>',btn('Kapat','closeModal()')+(d.state===2?btn('Yanıtı simüle et','changeDocV('+i+','+(d.type==='Yükle'?1:3)+')','p'):''))}
+function assignV(t,personal=false){
+ const mid=personal?(window._mi??1):null
+ letterV={personal,mid,name:personal?members[mid][0]:'',q:'',index:-1,custom:false,paper:'',text:'',type:'Oku',job:'',fee:'',date:''}
+ composeDocV()
+}
+function composeDocV(){
+ let d=letterV,names=[...new Set(['Alper Test',...members.map(m=>m[0]),...papersV.map(p=>p.name)])]
+ let member=d.personal?'<div class="vbox">Üye · <b>'+ve(d.name)+'</b></div>':`<label class="vl">Üye<input list="docNames" autocomplete="off" placeholder="Üye adı yaz veya listeden seç" value="${ve(d.name)}" oninput="letterV.name=this.value" id="docWho"></label><datalist id="docNames">${names.map(n=>'<option value="'+ve(n)+'"></option>').join('')}</datalist>`
+ let pick=`<label class="vl">Belge<input type="search" placeholder="Belge adı veya işlem türü ara" value="${ve(d.q)}" oninput="letterV.q=this.value;matchesDocV()" id="docQuery"></label><div id="docMatches"></div><div class="docCreate">${btn('+ Yeni belge oluştur','newPaperV()','ghost')}</div>`
+ let create=`<div class="msgBar"><strong>Yeni belge oluştur</strong>${btn('Aramaya dön','backSearchV()','s')}</div><div class="vpair">${inpV('Belge adı','letterName',d.paper,'text','maxlength="90" oninput="letterV.paper=this.value"')}${selectV('Üyeden beklenen işlem',[['Oku','Okuyup onaylasın'],['İmzala','İmzalasın'],['Yükle','Dosya yüklesin']],d.type,'letterV.type=this.value;composeDocV()','docType')}</div><label class="vl">${d.type==='Yükle'?'Yükleme talimatı':'Belge metni'}<textarea rows="5" oninput="letterV.text=this.value" id="letterBody" placeholder="Üyenin göreceği içeriği yaz">${ve(d.text)}</textarea></label><div class="muted">Bu belge yalnızca seçtiğin üye için hazırlanır. Kütüphaneye eklenmez.</div>`
+ let chosen=d.index>=0?`<label class="vl">Seçilen belge</label><div class="chosenV"><div><b>${ve(d.paper)}</b> ${badge(paperNamesV[d.type],'mute')}</div>${btn('Değiştir','backSearchV()','s')}</div><div class="docCopy">${ve(d.text)}</div>`:''
+ let terms=d.index===0?inpV('Unvan','letterJob',d.job,'text','oninput="letterV.job=this.value"')+'<div class="vpair">'+inpV('Başlangıç tarihi','letterDate',d.date,'date','oninput="letterV.date=this.value"')+inpV('Ücret · TL','letterFee',d.fee,'number','min="1" oninput="letterV.fee=this.value"')+'</div>':''
+ modal('Belge gönder','<div class="vfields msgV letterV">'+member+(d.custom?create:chosen||pick)+terms+'<div id="letterError" role="alert"></div></div>',backV+btn('Önizle','previewLetterV()','p'))
+ if(dEl('docMatches'))matchesDocV()
+}
+function matchesDocV(){
+ let q=normDocV(letterV.q)
+ dEl('docMatches').innerHTML=docLibV.map(([n,t],i)=>normDocV(n+' '+t+' '+paperNamesV[t]).includes(q)?`<button class="paperPick" onclick="choosePaperV(${i})">${I.doc}<span>${ve(n)}</span>${badge(paperNamesV[t],'mute')}<span aria-hidden="true">›</span></button>`:'').join('')||'<div class="dempty">Eşleşen belge bulunamadı.</div>'
+}
+function newPaperV(){Object.assign(letterV,{custom:true,paper:letterV.paper||letterV.q.trim().slice(0,90)});composeDocV();dEl('letterName').focus()}
+function backSearchV(){let d=letterV;if(d.index>=0)Object.assign(d,{paper:'',text:'',type:'Oku'});d.custom=false;d.index=-1;composeDocV();dEl('docQuery').focus()}
+function choosePaperV(i){let [paper,type,text]=docLibV[i];Object.assign(letterV,{index:i,paper,type,text,custom:false});composeDocV()}
+function previewLetterV(){
+ let d=letterV,fail=(message,id)=>{dEl('letterError').textContent=message;dEl(id)?.focus()}
+ if(!d.personal){let found=[...dEl('docNames').options].find(o=>normDocV(o.value)===normDocV(d.name));if(!found)return fail('Listeden bir üye seç.','docWho');d.name=found.value;d.mid=members.findIndex(m=>m[0]===d.name)}
+ if(!d.custom&&d.index<0)return fail('Bir belge seç veya yeni belge oluştur.','docQuery')
+ if(!d.paper.trim()||!d.text.trim())return fail('Belge adı ve içeriğini doldur.',d.paper.trim()?'letterBody':'letterName')
+ if(d.index===0&&(!d.date||!d.job.trim()||!(+d.fee>0)))return fail('Unvan, başlangıç tarihi ve ücret gir.','letterJob')
+ modal('Gönderim önizlemesi','<div class="vfields">'+paperBodyV(d)+'<div class="vbox">Bu örnekte gerçek gönderim yapılmaz. Onayladığında kayıt üyenin belgelerinde ve Belge Yönetimi’nde görünür.</div></div>',btn('Geri','composeDocV()')+btn('Gönderimi onayla','sendLetterV()','p'))
+}
+function sendLetterV(){
+ let d=letterV
+ papersV.unshift({...d,job:d.index===0?d.job:'',state:2,org:isOrg()?TENANT_CUST:'Champs'})
+ letterV=null
+ if(d.personal)mtab('belgeler');else docsV(3)
+ toast('Örnek gönderim oluşturuldu')
+}
+
 function reviewV(i){let d=papersV[i];modal('Belgeyi incele',`<div class="vbox">${ve(d.name)} · ${ve(d.paper)}<p>Örnek yükleme · ${i%2?'Tarih okunamadı':'Otomatik kontrollerden geçti'}</p></div>`,btn('Tekrar iste',`changeDocV(${i},2)`)+btn('Onayla',`changeDocV(${i},3)`,'p'))}
 function changeDocV(i,state){let d=papersV[i];d.state=state;docsV(state);toast('Örnek belge güncellendi')
 }
@@ -3339,7 +3449,7 @@ Object.assign(titles,{process:'Belge Yönetimi',notifform:'Otomasyon / Bildirim'
 Object.assign(navKey,{notifform:'automation',assign:'members',assessments:'members'})
 window._skelOn=false
 const previousMemberDocs=MT.belgeler
-MT.belgeler=()=>{let name=members[window._mi??1]?.[0],items=papersV.filter(d=>(d.mid!=null?d.mid===(window._mi??1):d.name===name)&&(!isOrg()||d.org===TENANT_CUST));return `<div class="vnote"><div><b>${ve(name)} · Belgeler</b>${items.map(d=>'<div style="margin-top:8px">'+ve(d.paper)+' · '+docTabs[d.state]+' '+(d.state===0?btn('Hazırla','prepareV('+papersV.indexOf(d)+')','s'):'')+'</div>').join('')}</div>${btn('Belge Yönetimi ↗','docsV(3)','s')}</div>`+previousMemberDocs()}
+MT.belgeler=()=>{let name=members[window._mi??1]?.[0],items=papersV.filter(d=>(d.mid!=null?d.mid===(window._mi??1):d.name===name)&&(!isOrg()||d.org===TENANT_CUST));return `<div class="vnote"><div><b>${ve(name)} · Belgeler</b>${items.map(d=>'<div style="margin-top:8px">'+ve(d.paper)+' · '+docStatusV(d)+' '+btn('Görüntüle','viewSentV('+papersV.indexOf(d)+')','s')+'</div>').join('')}</div>${btn('Belge Yönetimi ↗','docsV(3)','s')}</div>`+previousMemberDocs()}
 window.addEventListener('hashchange',()=>go(location.hash.replace('#/','')||'poolwiz'))
 if(!location.hash||location.hash==='#/poolwiz')openV();else go(location.hash.replace('#/',''))
 
